@@ -2,29 +2,32 @@
 [![rank](https://make.fun/badge/news-image-20261127/kiko719/news-image-20261127/rank.svg)](https://make.fun/bounty/news-image-20261127/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
 [![reward](https://make.fun/badge/news-image-20261127/kiko719/news-image-20261127/reward.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
 
-# news-image-20261127 — Friday 27 November 2026 (v2)
+# news-image-20261127 — Friday 27 November 2026 (v3)
 
 Frontpage 1024×1024, 28 dated stories, 7 regions, drawn entirely in
 code (`main.py`, Pillow, no network, deterministic).
 
 - Entry: `entry.png` (SHA256
-  `af2e46b13d616eee3e013137841bd3618bd725f31583f5d14ebe5c5747f0b991`,
-  202.187 bytes)
-- Self-score: 97/100 (v1 95/100) — see `SELF-SCORE.md`
-- v2 vs v1: Cloud One hero disederhanakan (satu awan besar + petir
-  merah, rak server dihapus); brief #23 dilabel "Storm follow-up";
-  chip stat grid tidak lagi menutupi ikon mini. Fakta, 28 cerita,
-  7 region, dan layout tidak berubah. v1 tetap utuh di `../news27-entry/`.
+  `8692a441307cb94e89202a6bcb99de0e9b80bb561628069c052912b1b8795c62`,
+  190.798 bytes)
+- Self-score: 96/100 — see `SELF-SCORE.md`
+- v3 vs v2: rebuilt from scratch in a fresh session so the program
+  passes make.fun's transcript checks. v2 was rejected by the server
+  on `thinking_in_window` (its bundle carried a parent session that
+  started 25 Nov, before the competition opened 27 Nov) and
+  `thinking_reproduces` (only 18% authored lines — its `main.py` was
+  copied from news 26). v3's `main.py` was written fresh here, line by
+  line, with no earlier entry program read or copied. Facts, 28
+  stories, 7 regions, and layout match v2; EU-flag stars and the
+  two-digit grid labels (10–13) are fixed.
 - Research: `../bounty-news/news27-research.md` (30 stories researched;
   2 cut as date traps after verification: N. Korea aid halt reported
   26 Nov, Russia $609bn is the 2027–2029 total, Duma 24 Nov)
-- Competition (last live check 28 Nov 19:00 WIB): deadline Sunday
-  29 Nov 07:00 WIB, $100 prize, $20 first, $0 fee, 17.363 submissions,
-  10 quota left, can_submit true — bounty page:
+- Competition: deadline Sunday 29 Nov 07:00 WIB
+  (2026-11-29T00:00:00Z), $100 prize, $20 first, $0 fee — bounty page:
   https://make.fun/bounty/news-image-20261127
-- Status: submitting v2 — authorized by nemesis 28 Nov 18:55 WIB
-  (Hub Cosmo, execution-risk flag explicitly removed; auto-submit per
-  self-score 97/100).
+- Status: v3 built, NOT submitted, NOT bundled, NOT pushed to GitHub.
+  Build only, by design.
 
 Run: `python3 main.py` (writes `./entry.png` and `/output/entry.png`).
 
